@@ -1,0 +1,378 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "BouncingBall",
+            "request": "launch",
+            "mainClass": "BouncingBall",
+            "projectName": "CS111_3f0834f7"
+        },
+        {
+            "type": "java",
+            "name": "JavaBasicos",
+            "request": "launch",
+            "mainClass": "JavaBasicos",
+            "projectName": "CS111_34a4336"
+        },
+        {
+            "type": "java",
+            "name": "Launch WeatherGenerator",
+            "request": "launch",
+            "mainClass": "WeatherGenerator",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Launch AddTwo",
+            "request": "launch",
+            "mainClass": "AddTwo",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Array2D",
+            "request": "launch",
+            "mainClass": "Array2D",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch ArrayAverage",
+            "request": "launch",
+            "mainClass": "ArrayAverage",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch ArrayCat",
+            "request": "launch",
+            "mainClass": "ArrayCat",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch ArrayProbs",
+            "request": "launch",
+            "mainClass": "ArrayProbs",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Average",
+            "request": "launch",
+            "mainClass": "Average",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch BouncingBall",
+            "request": "launch",
+            "mainClass": "BouncingBall",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Cats",
+            "request": "launch",
+            "mainClass": "Cats",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch CheckDigit",
+            "request": "launch",
+            "mainClass": "CheckDigit",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Circle1",
+            "request": "launch",
+            "mainClass": "Circle1",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Classroom",
+            "request": "launch",
+            "mainClass": "Classroom",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Classroom2",
+            "request": "launch",
+            "mainClass": "Classroom2",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Craps",
+            "request": "launch",
+            "mainClass": "Craps",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Even",
+            "request": "launch",
+            "mainClass": "Even",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Evens",
+            "request": "launch",
+            "mainClass": "Evens",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Exchange",
+            "request": "launch",
+            "mainClass": "Exchange",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch FindDuplicate",
+            "request": "launch",
+            "mainClass": "FindDuplicate",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Flip",
+            "request": "launch",
+            "mainClass": "Flip",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch HelloWorld",
+            "request": "launch",
+            "mainClass": "HelloWorld",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch IntOps",
+            "request": "launch",
+            "mainClass": "IntOps",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch LargestOfFive",
+            "request": "launch",
+            "mainClass": "LargestOfFive",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Lefties",
+            "request": "launch",
+            "mainClass": "Lefties",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Lottery",
+            "request": "launch",
+            "mainClass": "Lottery",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Nest1",
+            "request": "launch",
+            "mainClass": "Nest1",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Nest2",
+            "request": "launch",
+            "mainClass": "Nest2",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Nest3",
+            "request": "launch",
+            "mainClass": "Nest3",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Nest4",
+            "request": "launch",
+            "mainClass": "Nest4",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch NumDigs",
+            "request": "launch",
+            "mainClass": "NumDigs",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch NumProbs",
+            "request": "launch",
+            "mainClass": "NumProbs",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Palindrome",
+            "request": "launch",
+            "mainClass": "Palindrome",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Pay",
+            "request": "launch",
+            "mainClass": "Pay",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch RURottenTomatoes",
+            "request": "launch",
+            "mainClass": "RURottenTomatoes",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch RandomSeq",
+            "request": "launch",
+            "mainClass": "RandomSeq",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch RandomWalker",
+            "request": "launch",
+            "mainClass": "RandomWalker",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch RingArea",
+            "request": "launch",
+            "mainClass": "RingArea",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Shell",
+            "request": "launch",
+            "mainClass": "Shell",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Shifts",
+            "request": "launch",
+            "mainClass": "Shifts",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Square",
+            "request": "launch",
+            "mainClass": "Square",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Square2",
+            "request": "launch",
+            "mainClass": "Square2",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch StdDraw",
+            "request": "launch",
+            "mainClass": "StdDraw",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch StdIn",
+            "request": "launch",
+            "mainClass": "StdIn",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch StdOut",
+            "request": "launch",
+            "mainClass": "StdOut",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch SumFor",
+            "request": "launch",
+            "mainClass": "SumFor",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch SumWhile",
+            "request": "launch",
+            "mainClass": "SumWhile",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch TargetSign",
+            "request": "launch",
+            "mainClass": "TargetSign",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Temperature",
+            "request": "launch",
+            "mainClass": "Temperature",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch TestInput",
+            "request": "launch",
+            "mainClass": "TestInput",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Triangle",
+            "request": "launch",
+            "mainClass": "Triangle",
+            "projectName": "code_9a8f7964"
+        },
+        {
+            "type": "java",
+            "name": "Launch Triangle2",
+            "request": "launch",
+            "mainClass": "Triangle2",
+            "projectName": "code_9a8f7964"
+        }
+    ]
+}
